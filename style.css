@@ -1,0 +1,93 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+header,
+footer {
+  background: #333;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.hero,
+.card {
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.hero h1,
+.card h2 {
+  margin: 0 0 0.75rem;
+}
+
+.cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.button {
+  padding: 0.75rem 1rem;
+  text-decoration: none;
+  color: #fff;
+  background: #1d4ed8;
+}
+
+@media screen and (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 901px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  header,
+  footer,
+  .actions {
+    display: none;
+  }
+
+  .hero,
+  .card {
+    margin: 0 0 1rem;
+    border: 1px solid #999;
+  }
+}
